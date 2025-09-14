@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript for Beginners Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    h2 {
+      background: #222;
+      color: #fff;
+      padding: 10px;
+      border-radius: 8px;
+    }
+    pre {
+      background: #f4f4f4;
+      padding: 10px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    button {
+      margin-top: 10px;
+      padding: 8px 14px;
+      border: none;
+      background: #007bff;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Slide 1 -->
+  <div class="section">
+    <h2>Slide 1 – Basics of JavaScript</h2>
+    <p>JavaScript adds interactivity, works with variables, functions, conditions, and loops.</p>
+    <pre><code>
+let name = "Ali";      // variable
+function greet() {     // function
+  if (name) {
+    console.log("Hello " + name);
+  }
+}
+greet();
+    </code></pre>
+    <button onclick="greet()">Run Greet()</button>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="section">
+    <h2>Slide 2 – JavaScript in Action</h2>
+    <p>DOM manipulation & events in action:</p>
+    <p id="msg">Hi!</p>
+    <button onclick="changeText()">Click Me</button>
+    <pre><code>
+<p id="msg">Hi!</p>
+<button onclick="changeText()">Click Me</button>
+
+function changeText() {
+  document.getElementById("msg").innerHTML = "Hello from JS!";
+}
+    </code></pre>
+  </div>
+
+  <script>
+    let name = "Ali";
+    function greet() {
+      if (name) {
+        console.log("Hello " + name);
+        alert("Hello " + name);
+      }
+    }
+
+    function changeText() {
+      document.getElementById("msg").innerHTML = "Hello from JS!";
+    }
+  </script>
+</body>
+</html>
